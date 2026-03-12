@@ -44,6 +44,7 @@ CREATE INDEX IF NOT EXISTS idx_messages_r2_object_key ON messages(r2_object_key)
 CREATE TABLE IF NOT EXISTS sent_emails (
   id INTEGER PRIMARY KEY AUTOINCREMENT,
   resend_id TEXT,
+  from_name TEXT,
   from_addr TEXT NOT NULL,
   to_addrs TEXT NOT NULL,
   subject TEXT NOT NULL,
